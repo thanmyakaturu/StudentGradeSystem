@@ -1,0 +1,17 @@
+Test Case 1
+
+Input:
+Program executed.
+
+Expected Output:
+Displays 3 student records.
+
+--------------------------------
+
+Test Case 2
+
+Check:
+students.txt is created.
+
+Expected:
+Student data stored successfully.
